@@ -1,5 +1,5 @@
 {
-  "name": "vowel-highlighter",
+  "name": "th-vowel-highlighter",
   "version": "1.0.0",
   "description": "NPM pkg to highlight vowels in a string",
   "keywords": [
