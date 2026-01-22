@@ -1,0 +1,26 @@
+{
+  "name": "vowel-highlighter",
+  "version": "1.0.0",
+  "description": "NPM pkg to highlight vowels in a string",
+  "keywords": [
+    "npm",
+    "vowel",
+    "highlighter",
+    "vowel-highlighter"
+  ],
+  "homepage": "https://github.com/Tatwadarshi/vowel-highlighter#readme",
+  "bugs": {
+    "url": "https://github.com/Tatwadarshi/vowel-highlighter/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tatwadarshi/vowel-highlighter.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Tatwadarshi Hota",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test"
+  }
+}
